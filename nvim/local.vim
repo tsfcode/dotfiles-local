@@ -6,6 +6,11 @@ colorscheme gruvbox
 
 set splitright
 
+" nvim 0.13 made <C-LeftMouse> toggle a multicursor; swap it with g<LeftMouse>
+" so ctrl-click jumps to definition again and g-click places a multicursor
+nnoremap <C-LeftMouse> g<LeftMouse>
+nnoremap g<LeftMouse> <C-LeftMouse>
+
 let g:vdebug_options = {
 \       'path_maps': {
 \			'/home/tommy/code/fortnox': '/home/tommy/code/fortnox',
