@@ -1,0 +1,9 @@
+# Sourced by ./install.
+cargo install eza
+cargo install --locked starship
+cargo install stylua
+cargo install --git https://github.com/frahz/mdrop.git mdrop-cli mdrop-gui
+
+mkdir -p ~/.config/rofi
+lnk "rofi/config" ".config/rofi/config"
+lnk "rofi/config.rasi" ".config/rofi/config.rasi"
