@@ -7,8 +7,7 @@ My overrides (gruvbox theme and personal settings) for
 ```
 git clone git@github.com:jonaz/dotfiles.git
 cd dotfiles
-git clone -b local git@github.com:tsfcode/dotfiles.git local
-./install
+DOTFILES_LOCAL_REPO=git@github.com:tsfcode/dotfiles-local.git ./install
 ```
 
 Nothing is autostarted by sway: add `exec` lines in `sway/config.d/` if wanted.
