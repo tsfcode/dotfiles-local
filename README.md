@@ -11,4 +11,6 @@ git clone -b local git@github.com:tsfcode/dotfiles.git local
 ./install
 ```
 
+Nothing is autostarted by sway: add `exec` lines in `sway/config.d/` if wanted.
+
 `rofi/` and `starship/` are linked into `~/.config` by `install`.

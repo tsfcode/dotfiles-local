@@ -1,2 +1,0 @@
-# The base config no longer starts any apps.
-exec google-chrome-stable
