@@ -1,0 +1,2 @@
+# sway has no "restart" command (i3 only); reload the config instead
+bindsym $mod+Shift+r reload

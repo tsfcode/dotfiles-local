@@ -1,5 +1,7 @@
+@import "../../waybar/style.css";
+
 /* =================================================================
- * Solarized Dark Theme for Waybar
+ * Gruvbox Dark Theme for Waybar
  * ================================================================= */
 
 /* ----- Globala stilar ----- */
@@ -14,9 +16,9 @@
 
 /* ----- Huvudfältet ----- */
 #waybar {
-    background-color: #002b36; /* bg */
-    color: #93a1a1; /* fg */
-    border-bottom: 2px solid #073642; /* bg1 */
+    background-color: #282828; /* bg */
+    color: #ebdbb2; /* fg */
+    border-bottom: 2px solid #3c3836; /* bg1 */
 }
 
 /* ----- Moduler ----- */
@@ -32,65 +34,65 @@
 #window {
     padding: 0 10px;
     margin: 0 4px;
-    color: #839496; /* fg1 */
+    color: #d5c4a1; /* fg1 */
 }
 
 /* ----- Specifika moduler ----- */
 #workspaces button {
     padding: 0 5px;
     background-color: transparent;
-    color: #586e75; /* grey */
+    color: #928374; /* grey */
 }
 
 #workspaces button:hover {
     box-shadow: inherit;
     text-shadow: inherit;
-    background-color: #073642; /* bg2 */
+    background-color: #504945; /* bg2 */
 }
 
 #workspaces button.focused {
-    background-color: #586e75; /* bg3 */
-    color: #fdf6e3;
+    background-color: #665c54; /* bg3 */
+    color: #ebdbb2;
 }
 
 #workspaces button.urgent {
-    background-color: #dc322f; /* red */
-    color: #002b36;
+    background-color: #fb4934; /* red */
+    color: #282828;
 }
 
 #mode {
-    background-color: #d33682; /* purple */
-    color: #002b36;
+    background-color: #d3869b; /* purple */
+    color: #282828;
     font-weight: bold;
 }
 
 /* ----- Statusfärger ----- */
 #clock, #battery, #cpu, #memory, #network, #pulseaudio {
-    background-color: #073642; /* bg1 */
+    background-color: #3c3836; /* bg1 */
 }
 
 #network.disconnected {
-    background-color: #dc322f; /* red */
+    background-color: #cc241d; /* red */
 }
 
 #pulseaudio.muted {
-    background-color: #586e75;
-    color: #002b36;
+    background-color: #928374;
+    color: #282828;
 }
 
 #battery.charging, #battery.plugged {
-    background-color: #859900; /* green */
-    color: #002b36;
+    background-color: #b8bb26; /* green */
+    color: #282828;
 }
 
 #battery.warning:not(.charging) {
-    background-color: #b58900; /* yellow */
-    color: #002b36;
+    background-color: #fabd2f; /* yellow */
+    color: #282828;
 }
 
 #battery.critical:not(.charging) {
-    background-color: #dc322f; /* red */
-    color: #002b36;
+    background-color: #fb4934; /* red */
+    color: #282828;
     animation-name: blink;
     animation-duration: 0.5s;
     animation-timing-function: linear;
@@ -100,8 +102,8 @@
 
 @keyframes blink {
     to {
-        background-color: #586e75;
-        color: #93a1a1;
+        background-color: #928374;
+        color: #ebdbb2;
     }
 }
 #custom-scroll {
