@@ -1,2 +1,3 @@
+# --no-warn: replacing a binding from the base config otherwise opens the swaynag error bar
 # sway has no "restart" command (i3 only); reload the config instead
-bindsym $mod+Shift+r reload
+bindsym --no-warn $mod+Shift+r reload
